@@ -1,0 +1,42 @@
+.navbar {
+  background-color: #6b5344;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.theme-toggle-btn {
+  background-color: #f5f0eb;
+  color: #2c1810;
+  border: 2px solid #2c1810;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: bold;
+  margin-left: auto;
+  margin-right: 1rem;
+}
+
+.nav-link {
+  color: #f5f0eb;
+  font-size: 1.1rem;
+  padding-bottom: 4px;
+}
+
+.nav-link:hover {
+  opacity: 0.85;
+}
+
+.nav-link.active {
+  border-bottom: 3px solid #f5f0eb;
+  font-weight: bold;
+}
+
+.app.dark-mode .theme-toggle-btn {
+  background-color: #d4c4b0;
+  color: #1a0f08;
+  border-color: #f5f0eb;
+}

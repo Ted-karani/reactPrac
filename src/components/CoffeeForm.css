@@ -1,0 +1,93 @@
+.coffee-form {
+  background-color: #9a8570;
+  border-radius: 12px;
+  padding: 2rem;
+  max-width: 420px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.form-title {
+  color: #f5f0eb;
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+  text-align: center;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.form-group label {
+  color: #f5f0eb;
+  font-size: 0.9rem;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  padding: 0.6rem;
+  border: 2px solid #d4c4b0;
+  border-radius: 4px;
+  background-color: #f5f0eb;
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  border-color: #6b5344;
+}
+
+.form-group.has-error input {
+  border-color: #c0392b;
+}
+
+.assistive-text {
+  font-size: 0.75rem;
+  color: #e8ddd0;
+}
+
+.error-text {
+  font-size: 0.8rem;
+  color: #ffcccc;
+}
+
+.submit-message {
+  text-align: center;
+  color: #f5f0eb;
+  margin: 0.5rem 0;
+  font-size: 0.9rem;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 0.8rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.submit-btn {
+  background-color: #6b2d2d;
+  color: white;
+  border: none;
+  padding: 0.7rem 2rem;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.submit-btn:hover {
+  background-color: #5a2424;
+}
+
+.cancel-btn {
+  background-color: #5c4a3a;
+  color: white;
+  border: none;
+  padding: 0.7rem 1.2rem;
+  border-radius: 4px;
+  font-size: 1rem;
+}
